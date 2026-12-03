@@ -1,50 +1,28 @@
-# EX No.3.2. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
-## AIM:
-To create a 3D model from given orthographic projection.
+# EXPERIMENT 3.2
 
-## REQUIREMENTS:
-1. Autodesk fusion 360
+## AIM
+To sketch the given drawing with dimensions using Fusion 360 tool.
+
+## REQUIREMENTS
+1. Autodesk Fusion 360
 2. Windows 10
-3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+3. 16 GB of RAM (integrated graphics recommend 2 GB or more)
+4. 2.5 Mbps or faster download; 500 Kbps or faster upload
 
-## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+## PROCEDURE
+1. Select the **XY Plane** and create a new sketch.
+2. Set the drawing units to **millimetres (mm)** using the UNITS command.
+3. Draw the arch-shaped profile with an **outer radius of 110 mm**, an **inner opening width of 120 mm**, and a **base thickness of 30 mm**. Maintain the **overall width of 420 mm**.
+4. Use the **Trim** and **Dimension** tools to remove unwanted lines and apply the required dimensions. Click **Finish Sketch**.
+5. Select the completed profile and use the **Extrude** tool to extrude it to a depth of **150 mm**.
+6. Click **Construct → Offset Plane** and create a plane at the middle of the model.
+7. Select the newly created plane and start a **New Sketch**. Draw the required rectangular and circular profiles using the dimensions given in the diagram. While extruding, make sure the operation is set to **Join**.
+8. Use the **Extrude** tool to create the required features and apply the **Mirror** tool to reproduce the features symmetrically on the opposite side.
+9. Create the required holes with diameters of **40 mm** and **20 mm** using the **Extrude Cut** option.
+10. Click **Finish Sketch** to complete the model and verify the final design.
 
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
+## SKETCHES AND OUTPUT
+The reference Word document includes the intermediate sketches, the completed isometric model, and the drafted output drawing. The extracted reference images are available in the `images/` folder.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
-
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
-
-7.	Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
-
-
-8.	After finishing the model convert to drawing sheet per  ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
-
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
-
-## OUTPUT:
-
-## RESULT:
-Thus, 3D model is created from orthographic projection.
-
-
-
+## RESULT
+Thus the given sketch is drawn and drafted using the Fusion 360 tool.
